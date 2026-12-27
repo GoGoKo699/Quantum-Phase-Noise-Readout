@@ -1,0 +1,31 @@
+# Quantum Phase Noise Readout
+
+> How many weak qubits distinguish smooth diffusion from sudden resets when the two sources agree on every set of three sites?
+
+## Start here
+
+- [Story and main results](README.md)
+- [Proof route](science/README.md)
+- [Exact theorem, assumptions, constants and examples](science/model.md)
+
+One fair bit selects a fixed symmetric phase-step law. Conditional on a stationary phase path the equatorial qubits are independent. Every supplied qubit counts. Local visibility r vanishes at fixed laws and fixed first unmatched harmonic k. Both laws have a uniform component and all matched lower harmonics are nonzero.
+
+## Questions
+
+- [Why do fewer than 2k sites reveal nothing?](science/score.md) Charge paths, all gap weights, and the two score variances.
+- [Which measurements attain the sharp curves?](science/blocks.md) Common random rotations per block, a collective eigenbasis or individual equatorial signs, and the likelihood test.
+- [Can arbitrary feedback do better?](science/converse.md) Sparse reset flags, reverse preparation, chronological orthogonality and completion of the predictable variance.
+- [Can waiting help without joint measurements?](science/delay.md) A strict improvement at k=2 and q=1/3 with two delayed qubits. The optimal buffered strategy remains open.
+
+## Interpretation
+
+At fixed success strictly between one half and one, immediate readout needs 2^(2k-1) times as many samples asymptotically as joint readout. This ratio concerns arrival-order measurements with classical memory. Never extend the bound to arbitrary measurement orders, to optimized input probes, or to k growing with sample size.
+
+## Study and reproduce
+
+- [Four-qubit example and textbook bridge](learning/BRIDGE.md)
+- [Thirty milestones](learning/MILESTONES.md)
+- [Verification and limits](verification/README.md)
+- [Exact tests](verification/check.py)
+- [Scientific comparisons](references/related-work.md)
+- [Bibliography](references/references.bib)

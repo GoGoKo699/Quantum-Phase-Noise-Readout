@@ -27,3 +27,5 @@ Here the source supplies the mixed qubits. We hold the two step laws fixed and l
 [Matsumoto, Proposition 4.1 and §4.2](https://arxiv.org/abs/1010.1030) gives the reverse test. Two classical laws followed by the same state preparation reproduce the two segment states. Observing the classical label therefore bounds what any joint measurement can achieve.
 
 [McLeish, Theorem 2.3, p. 621](https://doi.org/10.1214/aop/1176996608) gives the martingale central limit theorem for the normalized likelihood increments. After completing any shortfall in predictable variance in the upper bound, the largest absolute increment vanishes under a deterministic bound and the sum of squared increments converges in probability to one. This step converts the variance comparison into a testing risk.
+
+[Structured bibliography](references.bib) · [Textbook bridge](../learning/BRIDGE.md)

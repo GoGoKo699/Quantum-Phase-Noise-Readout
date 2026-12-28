@@ -32,6 +32,6 @@ Here the source supplies the mixed qubits. In the fixed-law result we hold the t
 
 ## Vanishing step size
 
-The [prescribed train expansion](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/188b9fa1088b54ffbb7a0b3a6f620d3e572900bc/science/weak-train.md) transfers the phase-channel comparison to weak carriers. It controls the entire remainder in normalized trace. This account derives the chronological bound, a collective phase measurement and the limiting absolute scores. The fixed-law theorem does not cover the diverging correlation time.
+The [prescribed train expansion](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/49fb5faf29e0f3b88df2e7e1e4dd5bddaaff2720/science/weak-train.md) transfers the phase-channel comparison to weak carriers. It controls the entire remainder in normalized trace. This account derives the chronological bound, a collective phase measurement and the limiting absolute scores. The fixed-law theorem does not cover the diverging correlation time.
 
 [Guţă and Kahn](https://arxiv.org/abs/quant-ph/0512075) study local asymptotic normality of independent identical qubits. Here the phase law couples the sites after averaging. The [bin argument](../science/continuous.md) takes the tracial limit directly for the measurement objective. It needs no equivalence of the full quantum and classical experiments.

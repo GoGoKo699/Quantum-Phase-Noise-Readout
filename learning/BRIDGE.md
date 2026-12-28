@@ -9,7 +9,7 @@ The starting point is John Watrous, [*The Theory of Quantum Information*](https:
 | [Chapter 2, sections 2.3.1–2.3.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) | Associate each classical result with a positive effect. Effects sum to the identity. |
 | [Chapter 3, section 3.1.1, Theorem 3.4](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) | Use the Holevo–Helstrom theorem to identify optimal success for a given pair of states. |
 
-[Chapter 3, `3.2, Theorem 3.33](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) relates fidelity to trace distance. For two equatorial states of the same visibility, use their angle difference to evaluate squared fidelity. Multiplying it along a trajectory gives the [common-phase bound](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/main/science/weak-train.md).
+[Chapter 3, section 3.2, Theorem 3.33](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) relates fidelity to trace distance. For two equatorial states of the same visibility, use their angle difference to evaluate squared fidelity. Multiplying it along a trajectory gives the [common-phase bound](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/main/science/weak-train.md).
 
 ## What the two states represent
 

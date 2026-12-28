@@ -40,7 +40,7 @@ J_N&=N^{-3}\sum_{i\lt j\lt k\lt l}(k-j)W_{ijkl}.
 \end{aligned}
 ```
 
-The [weak-train expansion in Quantum Phase Drift Capacity](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/188b9fa1088b54ffbb7a0b3a6f620d3e572900bc/science/weak-train.md) gives
+The [weak-train expansion in Quantum Phase Drift Capacity](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/49fb5faf29e0f3b88df2e7e1e4dd5bddaaff2720/science/weak-train.md) gives
 
 ```math
 2^N(\rho_{\mathrm R}-\rho_{\mathrm B})

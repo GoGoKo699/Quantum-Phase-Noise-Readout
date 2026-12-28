@@ -124,6 +124,8 @@ Revisit M25 with a pair of sites whose axes depend on later signs. Separate sing
 
 Use M16 and M28 to charge rare triggers, missing endpoints and every term connecting two delayed pairs. Compare the [tail bounds](../science/delay.md) to the [exact arithmetic](../verification/README.md).
 
-### M30 · What does the sample ratio actually measure?
+### M30 · What survives when the correlation time grows?
 
 Connect M12, M27 and M29. State the sharp result with its fixed-law limit, then explain why it cannot quantify the advantage of entangling gates alone. Compare the [scope](../README.md) with the [earlier channel problem](../references/related-work.md).
+
+Starting with M08, M15 and M25, identify the middle-gap coefficient, sum its square and show which part of the chronological bound still holds. Compare the [two-half phase test](../science/cubic.md) with the [full absolute moment](../science/continuous.md). Explain why a squared norm alone cannot certify the joint lower bound.

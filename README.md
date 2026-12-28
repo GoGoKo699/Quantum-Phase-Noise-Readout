@@ -2,7 +2,13 @@
 
 A source might drift a little at every step, or it might hold still until a sudden reset. The two mechanisms can give **exactly the same state on any three qubits**, however far apart they arrive. How many weakly polarized qubits does a receiver need to tell them apart?
 
-**Joint readout needs one eighth as many samples as the best receiver that measures each qubit on arrival.** This is the leading sample cost at a fixed target accuracy as polarization vanishes. The source emits a separable state. The receiver gains by measuring coherences across different times.
+**Joint readout needs one eighth as many samples as the best receiver that measures each qubit on arrival.** This is the leading sample cost at fixed noise laws and fixed target accuracy as polarization vanishes. The source emits a separable state. The receiver gains by measuring coherences across different times.
+
+## What if phase drift slows as the qubits get weaker?
+
+For Brownian variance $`\kappa`$, reset probability $`1-e^{-\kappa/2}`$ and visibility $`\sqrt\kappa`$, consider $`\lfloor T/\kappa\rfloor`$ supplied qubits. First send $`\kappa`$ to zero, then $`T`$ to zero. **Both receivers gain at order $`T^3`$ over guessing.** The [joint coefficient](science/cubic.md) is at least $`1/(112\pi)`$. Every immediate adaptive receiver has coefficient at most $`1/(128\sqrt{10})`$.
+
+[Quantum Phase Drift Capacity](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/main/science/weak-train.md) derives the expansion for the prescribed states and the order of the fixed-error cost. Here the [comparison of measurements](science/continuous.md) keeps overlapping quartets throughout the train. The shorter [two-half test](science/cubic.md#an-explicit-joint-measurement) already proves a strict gap.
 
 ## What the receiver can do
 
@@ -34,6 +40,7 @@ Use the [textbook bridge](learning/BRIDGE.md) and [30 milestones](learning/MILES
 
 ```sh
 python3 verification/check.py
+python3 verification/check_cubic.py
 ```
 
 ## Purpose and contact

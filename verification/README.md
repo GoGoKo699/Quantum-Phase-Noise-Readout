@@ -41,3 +41,7 @@ Here the reset law has mass $`1/3`$ at zero and otherwise uses Haar measure. For
 The unrounded bounds give a normalized gain above 3.12 per million-site block. The more conservative bounds used in the proof still give a gain above 2.4. To convert these numbers to a gain in variance per site, multiply by $`\gamma^2/10^6`$ with $`\gamma=q^2(q-q^4)/8`$.
 
 These finite identities and tail bounds check the constants. The asymptotic risk and the upper bound for **all** chronological strategies rely on the [proof](../science/blocks.md).
+
+## Short-record checks
+
+Run `python3 verification/check_cubic.py` without optimization. This [standard-library check](check_cubic.py) builds every charged transition through eight sites, checks its coefficient, counts overlaps, and compares all branches of one adaptive X/Y tree with direct product-vector expectations. It sums spin ladder moments through half-size 2048. At 4096 sites the leading phase coefficient is about 0.00247873 and the finite adaptive ceiling is about 0.00246872. These numbers concern the leading observable alone. The script also checks the polynomial integral for the two linear filters with exact fractions. The [uniform comparison](../science/cubic.md) and [limit](../science/continuous.md) require the analytic arguments.

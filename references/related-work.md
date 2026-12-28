@@ -10,7 +10,7 @@ When the first differing harmonic is $`k\ge 2`$, every measurement on fewer than
 
 [Quantum Timestamped Entanglement](https://github.com/GoGoKo699/Quantum-Timestamped-Entanglement/blob/d5f33cc20b9e74f85641489830b40c5d382d5170/science/matched-phase-diagnostics.md) compares diffusion with a second process combining weaker diffusion and random $`\pi`$ jumps. It gives a four-herald test attaining the global optimum by local operations and classical communication between the two endpoints, and derives entanglement rates on a Poisson clock. Each endpoint can process several timestamps coherently.
 
-Here the source supplies the mixed qubits. We hold the two step laws fixed and let the polarization $`r`$ vanish. The limiting equal-prior errors determine the leading constants in the $`r^{-4k}`$ sample counts. At the same target error, measuring each qubit on arrival takes asymptotically $`2^{2k-1}`$ times as many samples as joint reception, even with adaptive choice of measurements. The factor is eight for drift versus resets. At common first harmonic $`1/3`$, delaying two qubits strictly improves on immediate readout. The optimal buffered receiver remains open.
+Here the source supplies the mixed qubits. In the fixed-law result we hold the two step laws fixed and let the polarization $`r`$ vanish. The limiting equal-prior errors determine the leading constants in the $`r^{-4k}`$ sample counts. At the same target error, measuring each qubit on arrival takes asymptotically $`2^{2k-1}`$ times as many samples as joint reception, even with adaptive choice of measurements. The factor is eight for drift versus resets. At common first harmonic $`1/3`$, delaying two qubits strictly improves on immediate readout. The optimal buffered receiver remains open.
 
 ## Statistical and physical precedents
 
@@ -29,3 +29,9 @@ Here the source supplies the mixed qubits. We hold the two step laws fixed and l
 [McLeish, Theorem 2.3, p. 621](https://doi.org/10.1214/aop/1176996608) gives the martingale central limit theorem for the normalized likelihood increments. After completing any shortfall in predictable variance in the upper bound, the largest absolute increment vanishes under a deterministic bound and the sum of squared increments converges in probability to one. This step converts the variance comparison into a testing risk.
 
 [Structured bibliography](references.bib) · [Textbook bridge](../learning/BRIDGE.md)
+
+## Vanishing step size
+
+The [prescribed train expansion](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/49fb5faf29e0f3b88df2e7e1e4dd5bddaaff2720/science/weak-train.md) transfers the phase-channel comparison to weak carriers. It controls the entire remainder in normalized trace. This account derives the chronological bound, a collective phase measurement and the limiting absolute scores. The fixed-law theorem does not cover the diverging correlation time.
+
+[Guţă and Kahn](https://arxiv.org/abs/quant-ph/0512075) study local asymptotic normality of independent identical qubits. Here the phase law couples the sites after averaging. The [bin argument](../science/continuous.md) takes the tracial limit directly for the measurement objective. It needs no equivalence of the full quantum and classical experiments.

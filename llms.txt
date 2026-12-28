@@ -12,6 +12,9 @@ One fair bit selects a fixed symmetric phase-step law. Conditional on a stationa
 
 ## Questions
 
+- [What if slowing drift and weak visibility coincide?](science/cubic.md) For visibility sqrt(kappa) take kappa to zero at fixed scaled time T, then T to zero. Joint and immediate success first differ at order T^3.
+- [How do all overlapping terms contribute?](science/continuous.md) A fourth-order stochastic integral characterizes the joint coefficient. A martingale optimization describes the immediate one.
+
 - [Why do fewer than 2k sites reveal nothing?](science/score.md) Charge paths, all gap weights, and the two score variances.
 - [Which measurements attain the sharp curves?](science/blocks.md) Common random rotations per block, a collective eigenbasis or individual equatorial signs, and the likelihood test.
 - [Can arbitrary feedback do better?](science/converse.md) Sparse reset flags, reverse preparation, chronological orthogonality and completion of the predictable variance.
@@ -26,6 +29,6 @@ At fixed success strictly between one half and one, immediate readout needs 2^(2
 - [Four-qubit example and textbook bridge](learning/BRIDGE.md)
 - [Thirty milestones](learning/MILESTONES.md)
 - [Verification and limits](verification/README.md)
-- [Exact tests](verification/check.py)
+- [Exact tests](verification/check.py) and [cubic score checks](verification/check_cubic.py)
 - [Scientific comparisons](references/related-work.md)
 - [Bibliography](references/references.bib)

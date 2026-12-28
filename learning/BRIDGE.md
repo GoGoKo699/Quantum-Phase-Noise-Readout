@@ -2,12 +2,14 @@
 
 [Project](../README.md) · [Milestones](MILESTONES.md) · [Experiment](../science/model.md)
 
-The starting point is John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), 2018 author-hosted manuscript. Two short passages suffice.
+The starting point is John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), 2018 author-hosted manuscript. Use the measurement and discrimination sections first. Add fidelity for the short record.
 
 | Read | Take into the project |
 | --- | --- |
 | [Chapter 2, sections 2.3.1–2.3.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) | Associate each classical result with a positive effect. Effects sum to the identity. |
 | [Chapter 3, section 3.1.1, Theorem 3.4](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) | Use the Holevo–Helstrom theorem to identify optimal success for a given pair of states. |
+
+[Chapter 3, `3.2, Theorem 3.33](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) relates fidelity to trace distance. For two equatorial states of the same visibility, use their angle difference to evaluate squared fidelity. Multiplying it along a trajectory gives the [common-phase bound](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/main/science/weak-train.md).
 
 ## What the two states represent
 
@@ -44,3 +46,9 @@ Why is there a factor of eight on a long stream? For many weak records the relev
 * [Delayed measurements](../science/delay.md) show precisely where the chronological proof needs its ordering assumption.
 
 Return to the four-qubit calculation after reading the proof. The short test explains why recognizing a difference on the first informative set need not tell you how to exploit many weak differences.
+
+## Why the distance matters again in a short window
+
+At visibility $`\sqrt\kappa`$ the four-slot matrix entry is $`\kappa^2\Delta/16`$, where $`\Delta`$ is the difference of phase multipliers. Its sign measurement gains $`\kappa^2\Delta/32`$. For slots spread across a short window, $`\Delta`$ is approximately three halves times the middle gap in scaled time. A single quartet still loses its signal as $`\kappa`$ decreases.
+
+Try summing the squared entries in normalized trace over all four-site supports. There are order $`N^4`$ of them. Orthogonality takes the square root of that count, giving order $`N^2\kappa^2 T`$, or $`T^3`$. This estimates a root mean square. To certify success we need an absolute first moment. The [double-phase decision](../science/cubic.md) supplies a signed test, and the [projection argument](../science/continuous.md) refines its bound. Neither calculation uses a sequence of independent short records.

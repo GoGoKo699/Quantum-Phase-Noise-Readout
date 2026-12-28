@@ -96,3 +96,5 @@ For $`s=\Phi(1)`$, joint readout needs approximately $`17521\,r^{-8}`$ samples t
 Any fixed order occurs. Start with the reset step law $`q\delta_0+(1-q)U`$. Add $`2a\cos(k\theta)\,U(d\theta)`$ to one law only, where $`0\lt2|a|\lt1-q`$. This changes just the coefficients at $`\pm k`$ and leaves a positive uniform component. For $`k=1`$ one can also compare uniform steps with diffusion. Then the ordinary pair correlations already carry the signal.
 
 [Proof of the decision law](converse.md) · [What changes with delay](delay.md)
+
+When both the phase steps and polarization vanish, see [the short-record result](cubic.md). The joint advantage persists there by a different argument.

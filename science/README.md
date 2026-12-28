@@ -14,8 +14,12 @@ That observation identifies a signal, but it leaves a measurement problem. Each 
 4. [The matching upper bounds](converse.md) reveal sparse resets for free. A classical simulation bounds arbitrary collective tests. Conditional orthogonality bounds adaptive one-site measurements.
 5. [The delayed measurement](delay.md) uses a few future outcomes to change the axes on two earlier qubits. The proof charges the neighboring sites, all distant terms and the ends of every block.
 
+## When the noise laws also change
+
+[Short records](cubic.md) start from a different scaling. Compare the double phase of two halves and bound every measurement on arrival. The [continuous limit](continuous.md) keeps every quartet, explains why the absolute moment matters and gives a larger certified gap.
+
 ## What to take away
 
 The ratio measures the cost of destroying each qubit immediately. It combines two permissions enjoyed by a joint receiver, the ability to wait and the ability to interfere outputs. The delayed example separates these permissions. It shows why the entire factor cannot be assigned to entangling gates.
 
-The absolute signal still falls rapidly with the order of the hidden harmonic. For the drift and reset comparison, halving visibility multiplies the leading sample count by 256 in **both** receiver classes. Changing the measurement changes the prefactor. Changing the source can change which power is relevant.
+The absolute signal still falls rapidly with the order of the hidden harmonic. For the fixed-law drift and reset comparison, halving visibility multiplies the leading sample count by 256 in **both** receiver classes. Changing the measurement changes the prefactor. Changing the source can change which power is relevant.

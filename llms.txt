@@ -28,6 +28,8 @@ At fixed success strictly between one half and one, immediate readout needs 2^(2
 
 - [Four-qubit example and textbook bridge](learning/BRIDGE.md)
 - [Thirty milestones](learning/MILESTONES.md)
+- [What if only the second harmonic differs for weak pure qubits?](science/quartets.md) One quartet gives equal success. Repetition reveals a difference in the powers of the excitation probability.
+
 - [Verification and limits](verification/README.md)
 - [Exact tests](verification/check.py) and [cubic score checks](verification/check_cubic.py)
 - [Scientific comparisons](references/related-work.md)

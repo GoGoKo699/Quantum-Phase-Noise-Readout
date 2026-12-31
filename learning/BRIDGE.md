@@ -52,3 +52,12 @@ Return to the four-qubit calculation after reading the proof. The short test exp
 At visibility $`\sqrt\kappa`$ the four-slot matrix entry is $`\kappa^2\Delta/16`$, where $`\Delta`$ is the difference of phase multipliers. Its sign measurement gains $`\kappa^2\Delta/32`$. For slots spread across a short window, $`\Delta`$ is approximately three halves times the middle gap in scaled time. A single quartet still loses its signal as $`\kappa`$ decreases.
 
 Try summing the squared entries in normalized trace over all four-site supports. There are order $`N^4`$ of them. Orthogonality takes the square root of that count, giving order $`N^2\kappa^2 T`$, or $`T^3`$. This estimates a root mean square. To certify success we need an absolute first moment. The [double-phase decision](../science/cubic.md) supplies a signed test, and the [projection argument](../science/continuous.md) refines its bound. Neither calculation uses a sequence of independent short records.
+
+## When the single-qubit state approaches vacuum
+
+Apply Watrous §3.1.1, Theorem 3.4 to the [pure-input quartet](../science/quartets.md).
+The two nonzero eigenvalues of the difference are ±3w/512, with w=μ²(1−μ)².
+The best one-quartet success is 1/2+3w/1024. The parity measurement attains it.
+Use §2.3.1 to group the joint measurement into two rank-one effects and their
+complement. The latter has probability 1−2w. Why does keeping this third label
+help when repeating the experiment?

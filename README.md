@@ -40,8 +40,18 @@ Use the [textbook bridge](learning/BRIDGE.md) and [30 milestones](learning/MILES
 
 ```sh
 python3 verification/check.py
+python3 verification/check_quartets.py
 python3 verification/check_cubic.py
 ```
+
+## When the single-qubit state approaches vacuum
+
+For pure conditional qubits with small excitation probability μ and matched first
+harmonics, the best joint and immediate tests tie on four sites. Yet fixed error
+requires order μ⁻² slots jointly and μ⁻⁴ with immediate adaptive measurements.
+The [quartet tests](science/quartets.md) explain how the two score variances differ.
+[Quantum-Drift-Readout](https://github.com/GoGoKo699/Quantum-Drift-Readout)
+proves the matching bounds for arbitrary receivers in each class.
 
 ## Purpose and contact
 

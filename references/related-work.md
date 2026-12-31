@@ -35,3 +35,12 @@ Here the source supplies the mixed qubits. In the fixed-law result we hold the t
 The [prescribed train expansion](https://github.com/GoGoKo699/Quantum-Phase-Drift-Capacity/blob/49fb5faf29e0f3b88df2e7e1e4dd5bddaaff2720/science/weak-train.md) transfers the phase-channel comparison to weak carriers. It controls the entire remainder in normalized trace. This account derives the chronological bound, a collective phase measurement and the limiting absolute scores. The fixed-law theorem does not cover the diverging correlation time.
 
 [Guţă and Kahn](https://arxiv.org/abs/quant-ph/0512075) study local asymptotic normality of independent identical qubits. Here the phase law couples the sites after averaging. The [bin argument](../science/continuous.md) takes the tracial limit directly for the measurement objective. It needs no equivalence of the full quantum and classical experiments.
+
+## Distinguishing matched spectra near vacuum
+
+The [single-emission analysis](https://github.com/GoGoKo699/Quantum-Drift-Readout/blob/2d0056747324cfbbcf2f173f304373069bf70e21/science/immediate.md)
+controls a POVM by comparison with the diagonal input. That experiment has
+different first harmonics. The [new quartet calculation](../science/quartets.md)
+combines the pure conditional input with matched first harmonics and fixed
+reset probability. [Tsang](https://arxiv.org/abs/1108.1829) compares measurements
+of spatial mutual coherence for two thermal modes.

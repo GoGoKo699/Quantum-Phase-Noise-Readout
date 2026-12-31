@@ -23,3 +23,7 @@ That observation identifies a signal, but it leaves a measurement problem. Each 
 The ratio measures the cost of destroying each qubit immediately. It combines two permissions enjoyed by a joint receiver, the ability to wait and the ability to interfere outputs. The delayed example separates these permissions. It shows why the entire factor cannot be assigned to entangling gates.
 
 The absolute signal still falls rapidly with the order of the hidden harmonic. For the fixed-law drift and reset comparison, halving visibility multiplies the leading sample count by 256 in **both** receiver classes. Changing the measurement changes the prefactor. Changing the source can change which power is relevant.
+
+## When the single-qubit state approaches vacuum
+
+The [pure-state quartet](quartets.md) uses the same charge paths with a different diagonal distribution. The conditional probability of landing on either informative string is small. A coherent measurement can distinguish such trials from the rest.

@@ -45,3 +45,12 @@ These finite identities and tail bounds check the constants. The asymptotic risk
 ## Short-record checks
 
 Run `python3 verification/check_cubic.py` without optimization. This [standard-library check](check_cubic.py) builds every charged transition through eight sites, checks its coefficient, counts overlaps, and compares all branches of one adaptive X/Y tree with direct product-vector expectations. It sums spin ladder moments through half-size 2048. At 4096 sites the leading phase coefficient is about 0.00247873 and the finite adaptive ceiling is about 0.00246872. These numbers concern the leading observable alone. The script also checks the polynomial integral for the two linear filters with exact fractions. The [uniform comparison](../science/cubic.md) and [limit](../science/continuous.md) require the analytic arguments.
+
+## Two hidden phase laws near vacuum
+
+Run the [quartet checks](check_quartets.py) with `python3 verification/check_quartets.py`.
+The code traces all sixteen computational strings against each other and every product
+of X outcomes at excitation probabilities 1/10 and 1/100. The exact probability gap
+in total variation is 3w/512 and the joint second moment is 2w, with w=μ²(1−μ)².
+Using the mixed equatorial diagonal would give 1/8 for that second moment and fails
+both checks. The [sample orders](../science/quartets.md) require a separate proof.

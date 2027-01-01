@@ -54,3 +54,7 @@ of X outcomes at excitation probabilities 1/10 and 1/100. The exact probability 
 in total variation is 3w/512 and the joint second moment is 2w, with w=μ²(1−μ)².
 Using the mixed equatorial diagonal would give 1/8 for that second moment and fails
 both checks. The [sample orders](../science/quartets.md) require a separate proof.
+
+## How much phase information remains when samples are missing?
+
+From the project root run `python3 verification/check_missing_sites.py` with assertions enabled. Expect `OK` on the final line. The [derivation](../science/missing-sites.md) explains the finite example and its limits.

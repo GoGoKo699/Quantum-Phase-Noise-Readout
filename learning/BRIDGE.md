@@ -61,3 +61,9 @@ The best one-quartet success is 1/2+3w/1024. The parity measurement attains it.
 Use §2.3.1 to group the joint measurement into two rank-one effects and their
 complement. The latter has probability 1−2w. Why does keeping this third label
 help when repeating the experiment?
+
+## How much phase information remains when samples are missing?
+
+Mark the retained slots on a time line before counting informative groups. Closing the gaps changes the underlying phase process. Use the physical distances in the contrast calculation.
+
+[Follow the argument](../science/missing-sites.md) · [Check the example](../verification/check_missing_sites.py)

@@ -34,3 +34,6 @@ At fixed success strictly between one half and one, immediate readout needs 2^(2
 - [Exact tests](verification/check.py) and [cubic score checks](verification/check_cubic.py)
 - [Scientific comparisons](references/related-work.md)
 - [Bibliography](references/references.bib)
+
+How much phase information remains when samples are missing?
+With independent known erasures and retention p, distinguishing weak mixed phase streams at first differing harmonic k costs order (p r²)^(−2k) emitted slots, even as p vanishes. See science/missing-sites.md for the assumptions and proof, learning/BRIDGE.md for the intuition and verification/check_missing_sites.py for the finite check.

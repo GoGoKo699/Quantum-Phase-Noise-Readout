@@ -27,3 +27,7 @@ The absolute signal still falls rapidly with the order of the hidden harmonic. F
 ## When the single-qubit state approaches vacuum
 
 The [pure-state quartet](quartets.md) uses the same charge paths with a different diagonal distribution. The conditional probability of landing on either informative string is small. A coherent measurement can distinguish such trials from the rest.
+
+## [How much phase information remains when samples are missing?](missing-sites.md)
+
+With independent known erasures and retention p, distinguishing weak mixed phase streams at first differing harmonic k costs order (p r²)^(−2k) emitted slots, even as p vanishes.

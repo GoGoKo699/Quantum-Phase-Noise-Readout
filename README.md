@@ -53,6 +53,12 @@ The [quartet tests](science/quartets.md) explain how the two score variances dif
 [Quantum-Drift-Readout](https://github.com/GoGoKo699/Quantum-Drift-Readout)
 proves the matching bounds for arbitrary receivers in each class.
 
+## How much phase information remains when samples are missing?
+
+With independent known erasures and retention p, distinguishing weak mixed phase streams at first differing harmonic k costs order (p r²)^(−2k) emitted slots, even as p vanishes.
+
+[Derivation](science/missing-sites.md) · [Worked connection](learning/BRIDGE.md) · [Finite check](verification/check_missing_sites.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
